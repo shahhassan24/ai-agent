@@ -62,7 +62,7 @@ export default function App() {
           onChange={(event) => setDraft(event.target.value)}
           autoFocus
         />
-        <button disabled={waiting}>Send</button>
+        <button disabled={waiting}>Send this</button>
       </form>
     </main>
   )

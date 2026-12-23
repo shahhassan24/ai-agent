@@ -10,7 +10,8 @@
     "dev": "concurrently --kill-others --names server,web \"npm:dev:server\" \"npm:dev:web\"",
     "dev:server": "uv run fastapi dev server/main.py --port 8100 --reload-dir server",
     "dev:web": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "eval": "uv run python -m server.evals.file_tools_eval"
   },
   "dependencies": {
     "react": "^19.3.1",
